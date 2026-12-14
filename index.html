@@ -564,6 +564,10 @@ body.modal-open { overflow: hidden; }
     .dept-platform .dp-go { width: 100%; text-align: center; }
   }
 
+  /* 校园报修&失物招领页：两行对调 —— 第 1 张（蜗壳寻物柜）独占一行，
+     第 2 张起另起一行排三列 */
+  #view-repair .rt-item:nth-child(2) { grid-column-start: 1; }
+
 </style>
 </head>
 <body>

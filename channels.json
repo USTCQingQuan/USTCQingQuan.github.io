@@ -9,6 +9,14 @@
       "desc": "宿舍、教室、公共设施损坏，最快的入口",
       "channels": [
         {
+          "name": "蜗壳寻物柜",
+          "kind": "link",
+          "value": "https://swzl.ustc.edu.cn/login/?next=/",
+          "desc": "校内失物招领平台（需统一身份认证登录）",
+          "status": "ok",
+          "verified": "2026-12-14"
+        },
+        {
           "name": "校园报修",
           "kind": "link",
           "value": "https://xsfw.ustc.edu.cn/repair-v2/pc-app/home",
@@ -31,14 +39,6 @@
           "desc": "微信搜「科大基建」关注，可报修、也可缴空调电费。用法见公众号「报修缴费 - 使用指南」",
           "status": "ok",
           "verified": "来源：《权益服务反馈渠道汇总》与团委公开文章"
-        },
-        {
-          "name": "蜗壳寻物柜",
-          "kind": "link",
-          "value": "https://swzl.ustc.edu.cn/login/?next=/",
-          "desc": "校内失物招领平台（需统一身份认证登录）",
-          "status": "ok",
-          "verified": "2026-12-14"
         }
       ]
     },
