@@ -269,7 +269,7 @@ export function makeNav(ids) {
   const SECTION_OF = {
     library: '学习资源', guides: '学习资源', skills: '学习资源', exams: '学习资源',
     channels: '学生权益反馈渠道', key: '学生权益反馈渠道', platforms: '学生权益反馈渠道', campus: '学生权益反馈渠道',
-    repair: '校园报修', dept: '部门直拨电话', teach: '教学服务',
+    repair: '校园报修&失物招领', dept: '部门直拨电话', teach: '教学服务',
     campusall: '校园平台', campus: '校园平台', platforms: '校园平台', union: '学生权益反馈渠道',
   };
   const LABEL_OF = {

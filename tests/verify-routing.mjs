@@ -81,7 +81,7 @@ console.log('=== 2. 顶部导航：首页 + 5 个分区 ===');
   console.log('  ' + labels.join(' | '));
   check('一级按钮数', tops.length, 6);
   check('一级按钮文案', labels.join(' | '),
-    '首页 | 学生权益反馈渠道 | 校园报修 | 部门直拨电话 | 教学服务 | 校园平台');
+    '首页 | 学生权益反馈渠道 | 校园报修&失物招领 | 部门直拨电话 | 教学服务 | 校园平台');
   check('学生会不在顶部导航里', labels.indexOf('学生会反馈渠道') >= 0, false);
 }
 
@@ -89,7 +89,7 @@ console.log('');
 console.log('=== 3. 深链下导航高亮同步 ===');
 {
   const CASES2 = [
-    ['#/repair', '校园报修'],
+    ['#/repair', '校园报修&失物招领'],
     ['#/dept', '部门直拨电话'],
     ['#/teach', '教学服务'],
     ['#/campus/campusall', '校园平台'],

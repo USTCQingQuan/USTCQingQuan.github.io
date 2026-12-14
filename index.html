@@ -1165,7 +1165,7 @@ const SECTIONS_ALL = [
   },
   {
     /* 报修是高频操作，单列一个顶部入口 */
-    id: "repair", label: "校园报修",
+    id: "repair", label: "校园报修&失物招领",
     subs: [
       { id: "repair", label: "报修入口", n: function () { return countChannelsIn(REPAIR_CAT_IDS); } },
     ],
@@ -1320,7 +1320,7 @@ const HOME_GROUPS = [
       { icon: "🎓", label: "学生会·研会", label2: "权益反馈渠道", to: "#/union/union",
         n: null },
       /* 报修是最高频的操作，直接在首页给入口 */
-      { icon: "🔧", label: "校园报修", to: "#/repair",
+      { icon: "🔧", label: "校园报修", label2: "失物招领", to: "#/repair",
         n: null },
       /* 第四个快捷入口 */
       { icon: "📞", label: "部门直拨电话", to: "#/dept",
